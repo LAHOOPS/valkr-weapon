@@ -1,0 +1,750 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LA NEWS | WNBA UPDATE</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;700&family=Space+Grotesk:wght@500;700&family=Jost:ital,wght@1,800&display=swap">
+
+<style>
+:root{--bg:#fff;--fg:#0a0a0a;--mute:#6b6b6b;--line:#0a0a0a;--soft:#f0f0f0}
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+
+/* HIDE SCROLLBAR — KEEP SCROLLING FUNCTIONAL */
+html, body {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+body {
+  -webkit-overflow-scrolling: touch;
+  overflow-x: hidden;
+}
+
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.7}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
+
+/* TOP BAR */
+.top{background:#0a0a0a;color:#fff;position:sticky;top:0;z-index:10}
+.top .wrap{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px;max-width:1100px}
+.logo{display:flex;gap:6px;align-items:baseline;font-family:'Jost','Futura',system-ui,sans-serif;font-style:italic;font-weight:800;font-size:24px;line-height:1}
+.logo i{color:#9b9b97}.logo em{color:#fff;letter-spacing:.06em}
+.bar{width:2px;height:22px;background:rgba(255,255,255,.7)}
+.top b{font-family:'Jost','Futura',system-ui,sans-serif;font-style:italic;font-weight:800;letter-spacing:.16em;font-size:13px;text-transform:uppercase;white-space:nowrap}
+
+/* TICKER */
+.tape{background:#fff;color:#0a0a0a;border-bottom:3px solid #0a0a0a;overflow:hidden;white-space:nowrap;font-family:'Archivo Black',sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.tape div{display:inline-block;padding:9px 0;animation:tape 28s linear infinite}
+.tape span{margin:0 22px}
+@keyframes tape{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tape div{animation:none}}
+
+/* HERO */
+.hero{padding-top:34px}
+.tag{display:inline-block;background:#0a0a0a;color:#fff;font:700 12px 'Space Grotesk',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;transform:rotate(-2deg)}
+h1{font-family:'Archivo Black','Impact',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(34px,8.2vw,74px);line-height:.98;letter-spacing:-.01em;margin:18px 0 16px;text-wrap:balance}
+h1 mark{background:#0a0a0a;color:#fff;padding:0 .14em}
+.by{font:500 13px 'Space Grotesk',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.by b{color:var(--fg)}
+.by .dot{width:5px;height:5px;background:var(--fg);border-radius:50%}
+
+/* IMAGES */
+.ph{position:relative;background:#e4e4e4;border:3px solid #0a0a0a;box-shadow:8px 8px 0 #0a0a0a;margin:30px 0 34px;overflow:hidden}
+.ph img{width:100%;height:auto}
+.ph.big{max-width:600px}
+.duo{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:28px;align-items:center;margin:30px 0}
+.duo .ph{margin:0}
+.duo blockquote,.duo p{margin:0}
+.duo.flip{grid-template-columns:minmax(0,1fr) minmax(0,270px)}
+@media (max-width:640px){.duo,.duo.flip{grid-template-columns:1fr;gap:22px}.duo .ph{max-width:300px}}
+.ph.fail{min-height:220px;display:grid;place-items:center}
+.ph.fail::after{content:attr(data-alt);font:400 22px 'Archivo Black',sans-serif;text-transform:uppercase;text-align:center;padding:20px}
+.ph figcaption{position:absolute;left:0;bottom:0;background:#0a0a0a;color:#fff;font:500 11px 'Space Grotesk',sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px}
+
+/* ARTICLE */
+article p{margin:0 0 1.15em}
+article>p:first-of-type::first-letter{font-family:'Archivo Black',sans-serif;float:left;font-size:4.4em;line-height:.82;padding:6px 10px 0 0}
+article a{font-weight:700;text-decoration:none;background:linear-gradient(#0a0a0a,#0a0a0a) 0 100%/100% 3px no-repeat;transition:background-size .2s,color .2s}
+article a:hover,article a:focus-visible{background-size:100% 100%;color:#fff;outline:none}
+article a::after{content:" ↗";font-size:.75em}
+h2.sec{font-family:'Archivo Black',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(22px,4.6vw,34px);line-height:1.05;margin:46px 0 14px;display:flex;gap:12px;align-items:center}
+h2.sec::before{content:"";width:34px;height:12px;background:#0a0a0a;flex:none;transform:skew(-20deg)}
+blockquote{margin:26px 0;padding:18px 20px;border:3px solid #0a0a0a;border-left-width:14px;background:var(--soft);font:500 clamp(18px,3.4vw,23px)/1.35 'Space Grotesk',sans-serif}
+blockquote cite{display:block;margin-top:10px;font:700 12px 'Space Grotesk',sans-serif;letter-spacing:.12em;text-transform:uppercase;font-style:normal}
+blockquote cite a{background:none}
+
+/* PLAYOFF STATS */
+.order{list-style:none;margin:22px 0 10px;padding:0;border:3px solid #0a0a0a}
+.order li{display:flex;align-items:center;gap:14px;padding:10px 14px;border-bottom:2px solid #0a0a0a;font:700 16px 'Space Grotesk',sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.order li:last-child{border-bottom:0}
+.order .n{font:400 22px 'Archivo Black',sans-serif;width:34px}
+.order .via{font-weight:500;text-transform:none;letter-spacing:0;color:var(--mute);font-size:13px}
+.order li.one{background:#0a0a0a;color:#fff}.order li.one .n{color:#fff}
+.order li.la{background:var(--soft)}
+.order-h{font:700 13px 'Space Grotesk',sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-top:28px}
+
+/* VALKYRIES ARTICLE EXTRAS */
+.ph.c{margin-left:auto;margin-right:auto;max-width:700px;margin-bottom:10px}
+.credit{text-align:center;margin:0 0 34px;font:500 11px 'Space Grotesk',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.kn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 34px}
+.kn div{border:3px solid #0a0a0a;padding:14px 12px 12px;box-shadow:5px 5px 0 #0a0a0a;background:#fff}
+.kn b{display:block;font:400 clamp(28px,5vw,44px)/1 'Archivo Black',sans-serif}
+.kn span{display:block;margin-top:6px;font:700 11px/1.3 'Space Grotesk',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.kn div:nth-child(even){background:#0a0a0a;color:#fff;box-shadow:5px 5px 0 #6b6b6b}
+.kn div:nth-child(even) span{color:#b8b8b8}
+@media (max-width:640px){.kn{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+article a.vid{display:block;margin:28px 0 6px;background:#0a0a0a;color:#fff;font-weight:400;border:3px solid #0a0a0a;box-shadow:8px 8px 0 #6b6b6b;text-align:center;padding:52px 20px;transition:transform .15s,background .15s,color .15s}
+article a.vid::after{content:none}
+article a.vid:hover,article a.vid:focus-visible{background:#fff;color:#0a0a0a;transform:translate(-4px,-4px)}
+.vid .pl{display:block;font-size:54px;line-height:1}
+.vid .wv{display:block;margin-top:12px;font:400 18px 'Archivo Black',sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.vsrc{margin:6px 0 30px;font:500 11px 'Space Grotesk',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+
+.stage{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);border:3px solid #0a0a0a;margin:26px 0;box-shadow:8px 8px 0 #0a0a0a}
+.stage .l{background:#0a0a0a;color:#fff;padding:18px;display:flex;flex-direction:column;gap:8px}
+.stage .rd{font:400 clamp(26px,4vw,34px)/1 'Archivo Black',sans-serif;text-transform:uppercase}
+.stage .vs{font:700 12px 'Space Grotesk',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#b8b8b8}
+.stage .st{margin-top:auto;padding-top:14px;font:400 clamp(38px,6vw,50px)/1 'Archivo Black',sans-serif;color:#dadad9}
+.stage .st small{display:block;margin-top:6px;font:700 11px/1.3 'Space Grotesk',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#b8b8b8}
+.stage .r{padding:18px 22px 6px}
+@media (max-width:640px){.stage{grid-template-columns:1fr}}
+
+.lead{list-style:none;margin:22px 0 24px;padding:0;border:3px solid #0a0a0a}
+.lead li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:6px 12px;padding:12px 14px;border-bottom:2px solid #0a0a0a}
+.lead li:last-child{border-bottom:0}
+.lead .n{font:400 22px 'Archivo Black',sans-serif}
+.lead .nm{font:700 16px 'Space Grotesk',sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.lead .v{font:700 13px 'Space Grotesk',sans-serif;text-align:right}
+.lead .bar2{grid-column:2/-1;height:12px;background:#e4e4e4;border:2px solid #0a0a0a}
+.lead .bar2 i{display:block;height:100%;background:#0a0a0a}
+
+/* MORE FROM LA NEWS */
+.more{background:#0a0a0a;color:#fff;margin-top:70px;padding:44px 0 60px}
+.more .wrap{max-width:1100px}
+.more h2{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:clamp(28px,6vw,52px);line-height:1;text-transform:uppercase;margin:0 0 26px}
+.more h2 span{color:#9b9b97;font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{display:flex;flex-direction:column;color:#fff;text-decoration:none;border:2px solid #fff;background:#0a0a0a;transition:transform .15s,box-shadow .15s}
+.card:hover,.card:focus-visible{transform:translate(-5px,-5px);box-shadow:8px 8px 0 #fff;outline:none}
+.card .im{aspect-ratio:4/3;background:#2a2a2a;overflow:hidden;border-bottom:2px solid #fff;display:grid;place-items:center}
+.card .im img{width:100%;height:100%;object-fit:cover}
+.card .im.fail::after{content:"LA NEWS";font:400 20px 'Archivo Black',sans-serif;color:#555;letter-spacing:.1em}
+.card .tx{padding:14px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{margin:0;font:400 19px/1.15 'Archivo Black',sans-serif;text-transform:uppercase;text-wrap:balance}
+.card time{margin-top:auto;font:500 11px 'Space Grotesk',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#b8b8b8;display:flex;justify-content:space-between;align-items:center}
+.card time::after{content:"↗";font-size:16px;color:#fff}
+.card.off{opacity:.55;pointer-events:none}
+.card.off time::after{content:""}
+
+/* FOOTER */
+.ft{background:#1d1d1f;color:#fff;border-top:4px solid #fff;padding:0 0 26px;overflow:hidden}
+.ft .wrap{max-width:1100px}
+.ft-tape{background:#fff;color:#0a0a0a;transform:rotate(-1.6deg);margin:38px -24px 0;overflow:hidden;white-space:nowrap;border:3px solid #0a0a0a;font:400 clamp(24px,5vw,44px) 'Archivo Black',sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.ft-tape .la{font-size:2.5em;line-height:.7;letter-spacing:-.02em}
+.ft-tape div{display:inline-block;padding:16px 0;animation:tape 26s linear infinite}
+.ft-tape span{margin:0 24px;vertical-align:middle}
+.ft-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:44px;align-items:start}
+.ft h4{margin:0 0 6px;font:400 clamp(22px,3.6vw,32px)/1.05 'Archivo Black',sans-serif;text-transform:uppercase}
+.ft .sub{margin:0 0 20px;font:500 14px 'Space Grotesk',sans-serif;color:#a8a8a8;letter-spacing:.04em}
+.ft-links{list-style:none;margin:0;padding:0;border-top:3px solid #fff}
+.ft-links a{display:flex;align-items:center;gap:18px;padding:14px 8px;border-bottom:3px solid #fff;text-decoration:none;color:#fff;font:400 clamp(26px,6vw,50px)/1 'Archivo Black',sans-serif;text-transform:uppercase;transition:background .2s,color .2s,padding .2s}
+.ft-links small{font:700 13px 'Space Grotesk',sans-serif;letter-spacing:.14em;color:#a8a8a8;width:28px;flex:none}
+.ft-links a::after{content:"↗";margin-left:auto;font-size:.7em;transition:transform .2s}
+.ft-links a:hover,.ft-links a:focus-visible{background:#fff;color:#0a0a0a;padding-left:22px;outline:none}
+.ft-links a:hover small{color:#555}
+.ft-links a:hover::after{transform:rotate(45deg)}
+
+.stk{display:flex;align-items:center;gap:14px;text-decoration:none;color:#0a0a0a;background:#fff;border:3px solid #fff;padding:12px 18px 12px 12px;margin-bottom:18px;box-shadow:6px 6px 0 #6b6b6b;transform:rotate(-2deg);transition:transform .18s,box-shadow .18s}
+.stk.b{transform:rotate(2deg);margin-left:22px}
+.stk:hover,.stk:focus-visible{transform:rotate(0) translate(-3px,-3px);box-shadow:10px 10px 0 #6b6b6b;outline:none}
+.stk i{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#0a0a0a;color:#fff;flex:none}
+.stk svg{width:28px;height:28px}
+.stk b{display:block;font:400 22px/1 'Archivo Black',sans-serif;text-transform:uppercase}
+.stk small{display:block;margin-top:4px;font:500 13px 'Space Grotesk',sans-serif;color:#555}
+.stk::after{content:"↗";margin-left:auto;font:400 22px 'Archivo Black',sans-serif}
+
+/* COPYRIGHT */
+.copy{
+  margin-top:46px;
+  padding-top:18px;
+  border-top:2px dashed #555;
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px 20px;
+  align-items:center;
+  justify-content:space-between;
+  font:500 12px 'Space Grotesk',sans-serif;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:#a8a8a8;
+}
+.copy .legal{
+  flex:1;
+  min-width:220px;
+  line-height:1.7;
+}
+.copy button{
+  font:400 12px 'Archivo Black',sans-serif;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  background:none;
+  color:#fff;
+  border:2px solid #fff;
+  padding:8px 14px;
+  cursor:pointer;
+}
+.copy button:hover,
+.copy button:focus-visible{
+  background:#fff;
+  color:#0a0a0a;
+  outline:none;
+}
+
+/* ABOUT US */
+.ab{padding:58px 0 46px}
+.ab-tag{display:inline-block;background:#fff;color:#0a0a0a;font:400 13px 'Archivo Black',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;transform:rotate(-2deg);margin-bottom:12px}
+.ab h3{margin:0 0 26px;font:400 clamp(26px,5vw,44px)/1 'Archivo Black',sans-serif;text-transform:uppercase}
+.ab h3 em{font-style:normal;color:transparent;-webkit-text-stroke:2px #fff}
+.ab-eq{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:center}
+.ab-card{border:3px solid #fff;padding:20px 20px 22px;display:flex;flex-direction:column;gap:12px;box-shadow:6px 6px 0 #6b6b6b;height:100%}
+.ab-lang{align-self:flex-start;background:#fff;color:#0a0a0a;font:700 12px 'Space Grotesk',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px}
+.ab-w{font:400 clamp(60px,12vw,120px)/.85 'Archivo Black',sans-serif;text-transform:uppercase;letter-spacing:-.02em}
+.ab-card.la .ab-w{color:#dadad9}
+.ab-card.hp .ab-w{font-size:clamp(40px,8vw,78px)}
+.ab-def{margin:0;font:500 clamp(16px,2.3vw,20px)/1.4 'Space Grotesk',sans-serif;color:#e9e9e9}
+.ab-op{font:400 clamp(34px,7vw,64px)/1 'Archivo Black',sans-serif}
+.ab-main{margin-top:26px;background:#fff;color:#0a0a0a;border:3px solid #fff;padding:24px 24px 26px;box-shadow:8px 8px 0 #6b6b6b;transform:rotate(-1deg);display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:center}
+.ab-main .ab-w{font-size:clamp(44px,9vw,88px)}
+.ab-main .ab-w span{color:#8a8a88}
+.ab-main .ab-def{color:#0a0a0a;font-size:clamp(16px,2.4vw,21px);font-weight:700}
+.ab-main .ab-lang{background:#0a0a0a;color:#fff;grid-column:1/-1}
+
+@media (max-width:760px){
+  .ab-eq{grid-template-columns:1fr}
+  .ab-op{justify-self:center}
+  .ab-main{grid-template-columns:1fr}
+  .ft-grid{grid-template-columns:1fr}
+  .stk.b{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){.ft-tape div{animation:none}}
+@media (max-width:520px){
+  .logo{font-size:18px}
+  .top b{font-size:10.5px;letter-spacing:.1em}
+  .ph{box-shadow:5px 5px 0 #0a0a0a}
+  body{font-size:16px}
+}
+
+/* LA HOOPS HEADER */
+.lah-header{height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px;background:#000;overflow:hidden;position:sticky;top:0;z-index:100;font-family:Oswald,"Arial Narrow",sans-serif}
+.lah-logo{flex:none;display:flex;align-items:center;color:#fff;text-decoration:none;font-size:22px}
+.lah-logo svg{height:36px;width:auto;display:block}
+.lah-nav{display:flex;gap:2px;min-width:0;overflow-x:auto;scrollbar-width:none}
+.lah-nav::-webkit-scrollbar{display:none}
+.lah-nav a{white-space:nowrap;color:#fff;text-decoration:none;font-size:14px;letter-spacing:1px;padding:6px 11px;border:1px solid transparent;transition:background .2s,color .2s}
+.lah-nav a:hover,.lah-nav a:focus-visible{border-color:#fff;outline:none}
+.lah-nav a.active{background:#fff;color:#000}
+@media (max-width:600px){.lah-header{gap:8px;padding:0 8px}.lah-logo svg{height:26px}.lah-nav a{font-size:12px;padding:5px 8px}}
+
+</style>
+</head>
+
+<body>
+
+<!-- LA HOOPS HEADER -->
+<header class="lah-header">
+  <a class="lah-logo" href="#" data-page="home" aria-label="LA HOOPS">
+    <svg viewBox="0 0 622 174" role="img" aria-label="LA HOOPS">
+      <linearGradient id="lah-g" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#bbb"/><stop offset="1" stop-color="#eee"/>
+      </linearGradient>
+      <path fill="url(#lah-g)" fill-rule="evenodd" d="M1,3 6,86 2,106 2,121 4,142 8,150 21,154 40,154 70,151 86,152 87,153 89,164 94,168 110,173 127,173 130,171 132,166 133,150 137,131 140,127 144,126 148,130 147,162 150,170 158,172 174,174 184,172 191,167 193,155 181,95 176,46 173,38 166,31 159,27 146,25 130,26 117,30 112,36 107,50 103,78 97,102 78,100 61,103 55,108 53,120 50,122 47,118 47,108 50,101 51,48 56,26 56,5 52,0 36,2 30,0 17,0ZM144,73 146,102 141,104 138,101Z"/>
+      <path fill="#fff" fill-rule="evenodd" d="M217,70 201,168 220,168 228,124 262,124 262,130 256,168 275,168 290,70 271,70 264,108 230,108 230,106 236,70ZM365,70 352,67 330,69 311,80 299,93 291,111 289,122 289,135 294,151 299,158 307,165 324,170 336,170 348,168 365,158 379,142 387,122 388,110 387,96 379,80ZM352,87 363,95 368,107 368,117 363,132 358,140 346,149 333,152 320,149 313,142 310,134 309,121 313,107 319,97 332,88 342,86ZM464,70 452,67 430,69 412,79 399,92 391,110 388,129 390,142 393,150 404,163 412,168 424,170 436,170 448,168 467,156 480,140 487,120 487,98 480,82 472,74ZM454,88 462,95 467,105 467,120 462,134 454,143 444,150 432,152 420,149 413,142 409,132 409,119 413,106 422,94 432,88 441,86ZM548,74 534,70 501,70 486,168 505,167 512,131 526,131 536,129 544,124 551,117 556,106 558,92 555,81ZM519,85 534,88 537,91 538,98 535,108 530,113 514,115 514,111ZM609,69 601,67 584,69 571,79 565,89 563,98 565,111 572,119 591,128 595,132 596,138 593,146 585,153 574,152 568,146 564,140 553,149 551,152 553,156 565,168 576,170 593,168 606,158 613,148 616,132 614,120 606,112 586,102 583,96 586,88 592,84 602,84 610,91 622,77Z"/>
+    </svg>
+  </a>
+  <nav class="lah-nav" aria-label="LA Hoops navigation">
+    <a href="#" data-page="home" class="active">HOME</a>
+    <a href="#" data-page="news">NEWS</a>
+    <a href="#" data-page="wnba">WNBA</a>
+    <a href="#" data-page="unrivaled">UNRIVALED</a>
+    <a href="#" data-page="projectb">PROJECT B</a>
+    <a href="#" data-page="euro">EURO</a>
+    <a href="https://contact-us.lahoops.workers.dev/" target="_top" rel="noopener noreferrer">CONTACT US</a>
+  </nav>
+</header>
+
+<div class="tape" aria-hidden="true">
+  <div>
+    <span>Bay Areaaa</span><span>★</span><span>2026 WNBA Champions</span><span>★</span>
+    <span>VB + GW + TH</span><span>★</span><span>GSV ate the dream's dream</span><span>★</span>
+    <span>Bay Areaaa</span><span>★</span><span>2026 WNBA Champions</span><span>★</span>
+    <span>VB + GW + TH</span><span>★</span><span>GSV ate the dream's dream</span><span>★</span>
+    <span>Bay Areaaa</span><span>★</span><span>2026 WNBA Champions</span><span>★</span>
+    <span>VB + GW + TH</span><span>★</span><span>GSV ate the dream's dream</span><span>★</span>
+    <span>Bay Areaaa</span><span>★</span><span>2026 WNBA Champions</span><span>★</span>
+    <span>VB + GW + TH</span><span>★</span><span>GSV ate the dream's dream</span><span>★</span>
+  </div>
+</div>
+
+<main class="wrap hero">
+  <span class="tag">Champions · Teamwork</span>
+
+  <h1>The Valkyries’ teamwork to chase the <mark>dream</mark></h1>
+
+  <div class="by">
+    <span>November 19, 2026</span>
+    <span class="dot"></span>
+    <span>By <b>Hirai</b></span>
+  </div>
+
+  <figure class="ph big c" data-alt="Golden State Valkyries · WNBA Finals">
+    <img src="https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20261017__2300712802__v1__HighRes__2026WnbaFinalsGameOne-1792304686.jpg?resize=770%2C513&quality=80" alt="Golden State Valkyries in Game 1 of the 2026 WNBA Finals" referrerpolicy="no-referrer">
+    <figcaption>Golden State Valkyries · 2026 WNBA Finals</figcaption>
+  </figure>
+
+  <p class="credit">Photo: Ezra Shaw/Getty Images via AFP</p>
+
+  <div class="kn">
+    <div><b>7</b><span>Games in the Finals vs. Atlanta</span></div>
+    <div><b>68–63</b><span>Game 7 win · title</span></div>
+    <div><b>30</b><span>Gabby Williams in Game 7</span></div>
+    <div><b>50</b><span>Burton playoff assists</span></div>
+  </div>
+
+  <article>
+    <p>Fresh off capturing their first championship, the Golden State Valkyries are giving fans another look at what made their historic 2026 postseason run so special.</p>
+
+    <p>On November 18, the franchise shared a highlight reel featuring its top assists from the championship run, putting the spotlight on the ball movement, unselfish offense and defensive intensity that helped deliver a title in just their second season.</p>
+
+    <h2 class="sec">From the First Round to the Finals</h2>
+
+    <p>The recap takes fans through some of the team's standout playmaking moments across all three rounds of the postseason.</p>
+
+    <a class="vid" href="https://valkyries.wnba.com/watch/video/valkyries-top-assists-during-2026-championship-run" target="_blank" rel="noopener noreferrer">
+      <span class="pl">▶</span>
+      <span class="wv">Watch video</span>
+    </a>
+
+    <p class="vsrc">Video source: Official Golden State Valkyries website.</p>
+
+    <div class="stage">
+      <div class="l">
+        <div class="rd">Round 1</div>
+        <div class="vs">vs. Dallas Wings</div>
+        <div class="st">5.3<small>Burton assists per game</small></div>
+      </div>
+      <div class="r">
+        <p>Veronica Burton set the tone early, delivering a crisp dime to Janelle Salaün in Game 2. The chemistry between Burton and Gabby Williams also stood out, with the duo showcasing the kind of seamless ball movement that kept Golden State's offense flowing against Dallas.</p>
+        <p>Burton ultimately led the Valkyries in assists during the series, averaging 5.3 assists per game.</p>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="l">
+        <div class="rd">Semifinals</div>
+        <div class="vs">vs. Las Vegas Aces</div>
+        <div class="st">87–77<small>Game 3 · overtime · sweep</small></div>
+      </div>
+      <div class="r">
+        <p>Against the defending champions, the Valkyries brought more than just sharp passing. Their defensive pressure proved just as important.</p>
+        <p>One defining moment came in the fourth quarter of the series-clinching Game 3, when Gabby Williams came up with a steal at 69–69, helping spark Golden State's momentum before they pulled away in overtime for an 87–77 victory and a sweep of the Aces.</p>
+        <p>Williams also led the team in playmaking during the series, recording 3.7 assists per game.</p>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="l">
+        <div class="rd">WNBA Finals</div>
+        <div class="vs">vs. Atlanta Dream</div>
+        <div class="st">68–63<small>Game 7 · Finals MVP: Williams</small></div>
+      </div>
+      <div class="r">
+        <p>The Finals brought the ultimate test in a 7 games battle against Atlanta.</p>
+        <p>Gabby Williams continued creating opportunities for her teammates while delivering on the scoring end. Her performance reached another level in Game 7, exploding for 30 points to lead Golden State to a 68–63 victory, secure the championship and earn Finals MVP honours.</p>
+        <p>But the playmaking spotlight belonged to Veronica Burton, who led the Valkyries in assists throughout the Finals with 3.7 assists per game.</p>
+      </div>
+    </div>
+
+    <h2 class="sec">The Playmakers Behind the Title</h2>
+
+    <div class="duo">
+      <figure class="ph" data-alt="Burton, Williams &amp; Hayes">
+        <img src="https://i.postimg.cc/0jrmG4pz/Gemini-Generated-Image-iao2iaiao2iaiao2.jpg" alt="Veronica Burton, Gabby Williams and Tiffany Hayes" referrerpolicy="no-referrer">
+        <figcaption>VB · GW · TH</figcaption>
+      </figure>
+
+      <div>
+        <p>Looking at the entire postseason, Burton finished as Golden State's leading assist provider.</p>
+        <p>Across 13 playoff games, she recorded 50 total assists, averaging 3.8 per game. Williams followed with 43 assists at 3.3 per game.</p>
+      </div>
+    </div>
+
+    <div class="order-h">2026 Playoff Assist Leaders</div>
+
+    <ol class="lead">
+      <li>
+        <span class="n">1</span>
+        <span class="nm">Veronica Burton</span>
+        <span class="v">50 assists · 3.8 APG</span>
+        <span class="bar2"><i style="width:100%"></i></span>
+      </li>
+      <li>
+        <span class="n">2</span>
+        <span class="nm">Gabby Williams</span>
+        <span class="v">43 assists · 3.3 APG</span>
+        <span class="bar2"><i style="width:86%"></i></span>
+      </li>
+      <li>
+        <span class="n">3</span>
+        <span class="nm">Tiffany Hayes</span>
+        <span class="v">26 assists · 2.0 APG</span>
+        <span class="bar2"><i style="width:52%"></i></span>
+      </li>
+    </ol>
+
+    <p>The numbers reflect just how important the duo (Burton and Williams) was to Golden State's offensive rhythm throughout the championship run.</p>
+  </article>
+</main>
+
+<section class="more" aria-labelledby="mh">
+  <div class="wrap">
+    <h2 id="mh">More from <span>LA</span> NEWS</h2>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<footer class="ft">
+
+  <div class="ft-tape" aria-hidden="true">
+    <div>
+      <span class="la">LA</span><span>Hoops</span><span>★</span><span>Where her game becomes art</span><span>★</span>
+      <span class="la">LA</span><span>Hoops</span><span>★</span><span>Where her game becomes art</span><span>★</span>
+      <span class="la">LA</span><span>Hoops</span><span>★</span><span>Where her game becomes art</span><span>★</span>
+      <span class="la">LA</span><span>Hoops</span><span>★</span><span>Where her game becomes art</span><span>★</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+
+    <section class="ab" aria-labelledby="abh">
+      <span class="ab-tag">About us</span>
+      <h3 id="abh">The name, <em>explained.</em></h3>
+
+      <div class="ab-eq">
+        <div class="ab-card la">
+          <span class="ab-lang">French</span>
+          <div class="ab-w">LA</div>
+          <p class="ab-def">The feminine form of “the”.</p>
+        </div>
+
+        <div class="ab-op" aria-hidden="true">+</div>
+
+        <div class="ab-card hp">
+          <span class="ab-lang">English</span>
+          <div class="ab-w">HOOPS</div>
+          <p class="ab-def">Basketball. The game, the culture, the passion.</p>
+        </div>
+      </div>
+
+      <div class="ab-main">
+        <span class="ab-lang">= What we are</span>
+        <div class="ab-w"><span>LA</span> HOOPS</div>
+        <p class="ab-def">An independent women's basketball media and journalism platform, blending sports journalism, visual storytelling and interactive digital experiences.</p>
+      </div>
+    </section>
+
+    <div class="ft-grid">
+      <div>
+        <h4>Go places</h4>
+        <p class="sub">Pick a lane.</p>
+
+        <ul class="ft-links">
+          <li><a href="https://justwomenssports.com/"><small>01</small>Home</a></li>
+          <li><a href="https://justwomenssports.com/"><small>02</small>News</a></li>
+          <li><a href="https://justwomenssports.com/"><small>03</small>WNBA</a></li>
+          <li><a href="https://justwomenssports.com/"><small>04</small>Unrivaled</a></li>
+          <li><a href="https://justwomenssports.com/"><small>05</small>Project B</a></li>
+          <li><a href="https://contact-us.lahoops.workers.dev/" target="_top" rel="noopener noreferrer"><small>06</small>Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Stay connected with us</h4>
+        <p class="sub">Game takes, new drops, no cap.</p>
+
+        <a class="stk" href="https://www.instagram.com/lahoops.co?fqnt=MXFiZDE4bmZtNmJqNw==" target="_blank" rel="noopener noreferrer" aria-label="LA Hoops on Instagram">
+          <i>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4.2"/>
+              <circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </i>
+          <span><b>Instagram</b><small>@lahoops.co</small></span>
+        </a>
+
+        <a class="stk b" href="https://www.threads.com/@lahoops.co" target="_blank" rel="noopener noreferrer" aria-label="LA Hoops on Threads">
+          <i>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17.2 10.6C16.8 7.6 15 6 12 6c-3.1 0-5 2.2-5 6s1.9 6 5 6c2.4 0 4-1.2 4-3 0-2-1.8-2.8-3.7-2.8-1.6 0-2.6.7-2.6 1.7 0 .9.8 1.5 1.8 1.5 1.9 0 3-1.3 3.1-4.3z"/>
+            </svg>
+          </i>
+          <span><b>Threads</b><small>@lahoops.co</small></span>
+        </a>
+      </div>
+    </div>
+
+    <!-- UPDATED COPYRIGHT DISCLAIMER -->
+    <div class="copy">
+      <span class="legal">
+        © 2026 LA Hoops. All rights reserved. LA Hoops is an independent basketball platform and is not affiliated with or endorsed by any league, team, player, or media organization.
+      </span>
+
+      <button type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        Back to top ↑
+      </button>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+/* LA HOOPS NAVIGATION */
+const LA_HOOPS_LINKS = {
+  home: "",
+  news: "",
+  wnba: "",
+  unrivaled: "",
+  projectb: "",
+  euro: ""
+};
+
+document.querySelectorAll(".lah-nav a[data-page]").forEach(function(a){
+  const page = a.dataset.page;
+
+  if (LA_HOOPS_LINKS[page]) {
+    a.href = LA_HOOPS_LINKS[page];
+  }
+
+  a.addEventListener("click", function(e){
+    if (!LA_HOOPS_LINKS[page]) {
+      e.preventDefault();
+      return;
+    }
+
+    document.querySelectorAll(".lah-nav a").forEach(function(item){
+      item.classList.toggle("active", item.dataset.page === page);
+    });
+  });
+});
+</script>
+
+
+<script>
+/* CONTACT US — WHOLE PAGE NAVIGATION */
+document.querySelectorAll('a[href="https://contact-us.lahoops.workers.dev/"]').forEach(function(link){
+  link.addEventListener("click", function(e){
+    e.preventDefault();
+    var url = "https://contact-us.lahoops.workers.dev/";
+
+    try {
+      window.top.location.href = url;
+    } catch (err) {
+      window.location.href = url;
+    }
+  });
+});
+</script>
+
+<script>
+/* MORE FROM LA NEWS CARDS */
+var MORE=[
+  {
+    img:'https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20261017__2300712802__v1__HighRes__2026WnbaFinalsGameOne-1792304686.jpg?resize=770%2C513&quality=80',
+    title:'Valkyries top assists: 2026 championship run',
+    date:'Add date',
+    url:'https://valkyries.wnba.com/watch/video/valkyries-top-assists-during-2026-championship-run'
+  },
+  {
+    img:'https://justwomenssports.com/wp-content/uploads/2026/05/GettyImages-2275527189-1024x855.jpg',
+    title:'Toronto shocks the league, claims the No.1 pick',
+    date:'18 November, 2026',
+    url:''
+  },
+  {
+    img:'',
+    title:'Headline goes here',
+    date:'Add date',
+    url:''
+  },
+  {
+    img:'',
+    title:'Headline goes here',
+    date:'Add date',
+    url:''
+  }
+];
+
+var g=document.getElementById('grid');
+
+MORE.forEach(function(m){
+  var a=document.createElement(m.url?'a':'div');
+  a.className='card'+(m.url?'':' off');
+
+  if(m.url){
+    a.href=m.url;
+    a.target='_blank';
+    a.rel='noopener noreferrer';
+  }
+
+  var im=document.createElement('div');
+  im.className='im';
+
+  if(m.img){
+    var i=new Image();
+    i.alt='';
+    i.referrerPolicy='no-referrer';
+    i.onerror=function(){
+      i.remove();
+      im.classList.add('fail');
+    };
+    i.src=m.img;
+    im.appendChild(i);
+  }else{
+    im.classList.add('fail');
+  }
+
+  var tx=document.createElement('div');
+  tx.className='tx';
+
+  var h=document.createElement('h3');
+  h.textContent=m.title;
+
+  var t=document.createElement('time');
+  t.textContent=m.date;
+
+  tx.appendChild(h);
+  tx.appendChild(t);
+  a.appendChild(im);
+  a.appendChild(tx);
+  g.appendChild(a);
+});
+
+/* FALLBACK FOR UNAVAILABLE ARTICLE IMAGES */
+document.querySelectorAll('.ph img').forEach(function(i){
+  function f(){
+    i.parentNode.classList.add('fail');
+    i.remove();
+  }
+
+  i.addEventListener('error',f);
+
+  if(i.complete&&i.naturalWidth===0)f();
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
