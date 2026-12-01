@@ -343,7 +343,7 @@ article a.vid:hover,article a.vid:focus-visible{background:#fff;color:#0a0a0a;tr
 
 <!-- LA HOOPS HEADER -->
 <header class="lah-header">
-  <a class="lah-logo" href="#" data-page="home" aria-label="LA HOOPS">
+  <a class="lah-logo" href="https://home-page.lahoops.workers.dev/" aria-label="LA HOOPS">
     <svg viewBox="0 0 622 174" role="img" aria-label="LA HOOPS">
       <linearGradient id="lah-g" x1="0" y1="0" x2="1" y2="1">
         <stop offset="0" stop-color="#bbb"/><stop offset="1" stop-color="#eee"/>
@@ -353,13 +353,13 @@ article a.vid:hover,article a.vid:focus-visible{background:#fff;color:#0a0a0a;tr
     </svg>
   </a>
   <nav class="lah-nav" aria-label="LA Hoops navigation">
-    <a href="#" data-page="home" class="active">HOME</a>
-    <a href="#" data-page="news">NEWS</a>
-    <a href="#" data-page="wnba">WNBA</a>
-    <a href="#" data-page="unrivaled">UNRIVALED</a>
-    <a href="#" data-page="projectb">PROJECT B</a>
-    <a href="#" data-page="euro">EURO</a>
-    <a href="https://contact-us.lahoops.workers.dev/" target="_top" rel="noopener noreferrer">CONTACT US</a>
+    <a href="https://home-page.lahoops.workers.dev/" class="active">HOME</a>
+    <a href="https://main-page-news.lahoops.workers.dev/">NEWS</a>
+    <a href="https://main-page-wnba.lahoops.workers.dev/">WNBA</a>
+    <a href="https://main-page-unrivaled.lahoops.workers.dev/">UNRIVALED</a>
+    <a href="https://main-page-project-b-basketball.lahoops.workers.dev/">PROJECT B</a>
+    <a href="https://main-page-euro.lahoops.workers.dev/">EURO</a>
+    <a href="https://contact-us.lahoops.workers.dev/">CONTACT US</a>
   </nav>
 </header>
 
@@ -549,12 +549,13 @@ article a.vid:hover,article a.vid:focus-visible{background:#fff;color:#0a0a0a;tr
         <p class="sub">Pick a lane.</p>
 
         <ul class="ft-links">
-          <li><a href="https://justwomenssports.com/"><small>01</small>Home</a></li>
-          <li><a href="https://justwomenssports.com/"><small>02</small>News</a></li>
-          <li><a href="https://justwomenssports.com/"><small>03</small>WNBA</a></li>
-          <li><a href="https://justwomenssports.com/"><small>04</small>Unrivaled</a></li>
-          <li><a href="https://justwomenssports.com/"><small>05</small>Project B</a></li>
-          <li><a href="https://contact-us.lahoops.workers.dev/" target="_top" rel="noopener noreferrer"><small>06</small>Contact Us</a></li>
+          <li><a href="https://home-page.lahoops.workers.dev/"><small>01</small>Home</a></li>
+          <li><a href="https://main-page-news.lahoops.workers.dev/"><small>02</small>News</a></li>
+          <li><a href="https://main-page-wnba.lahoops.workers.dev/"><small>03</small>WNBA</a></li>
+          <li><a href="https://main-page-unrivaled.lahoops.workers.dev/"><small>04</small>Unrivaled</a></li>
+          <li><a href="https://main-page-project-b-basketball.lahoops.workers.dev/"><small>05</small>Project B</a></li>
+          <li><a href="https://main-page-euro.lahoops.workers.dev/"><small>06</small>Euro</a></li>
+          <li><a href="https://contact-us.lahoops.workers.dev/"><small>07</small>Contact Us</a></li>
         </ul>
       </div>
 
@@ -601,31 +602,19 @@ article a.vid:hover,article a.vid:focus-visible{background:#fff;color:#0a0a0a;tr
 <script>
 /* LA HOOPS NAVIGATION */
 const LA_HOOPS_LINKS = {
-  home: "",
-  news: "",
-  wnba: "",
-  unrivaled: "",
-  projectb: "",
-  euro: ""
+  home: "https://home-page.lahoops.workers.dev/",
+  news: "https://main-page-news.lahoops.workers.dev/",
+  wnba: "https://main-page-wnba.lahoops.workers.dev/",
+  unrivaled: "https://main-page-unrivaled.lahoops.workers.dev/",
+  projectb: "https://main-page-project-b-basketball.lahoops.workers.dev/",
+  euro: "https://main-page-euro.lahoops.workers.dev/"
 };
 
 document.querySelectorAll(".lah-nav a[data-page]").forEach(function(a){
   const page = a.dataset.page;
-
   if (LA_HOOPS_LINKS[page]) {
     a.href = LA_HOOPS_LINKS[page];
   }
-
-  a.addEventListener("click", function(e){
-    if (!LA_HOOPS_LINKS[page]) {
-      e.preventDefault();
-      return;
-    }
-
-    document.querySelectorAll(".lah-nav a").forEach(function(item){
-      item.classList.toggle("active", item.dataset.page === page);
-    });
-  });
 });
 </script>
 
